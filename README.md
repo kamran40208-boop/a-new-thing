@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301860,100:00D4FF&height=220&section=header&text=PAKISTAN%20AI&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Software%20Development%20%7C%20Creative%20Technology&descAlignY=58&descSize=16" width="100%" alt="Pakistan AI profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301860,100:00D4FF&height=220&section=header&text=INSHARAH%20NAYAB&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Software%20Development%20%7C%20Creative%20Technology&descAlignY=58&descSize=16" width="100%" alt="Pakistan AI profile banner"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Pakistan+AI+%F0%9F%91%8B;AI+%26+Software+Developer;Building%2C+learning%2C+and+creating+with+code;Turning+ideas+into+digital+experiences" alt="Typing animation"/>
